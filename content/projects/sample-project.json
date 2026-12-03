@@ -1,7 +1,8 @@
 {
-  "liveUrl": "https://codenew-xi.vercel.app",
+  "title": "CodeRoom",
   "tagline": "Real-Time Collaborative IDE",
-  "order": 1,
+  "description": "",
+  "cover": "/uploads/image_2026-12-03_104228847.png",
   "status": "Live",
   "tech": [
     "MongoDB Atlas",
@@ -9,8 +10,7 @@
     "Yjs",
     "Codemirror"
   ],
-  "cover": "/uploads/image_2026-09-28_172448310.png",
-  "title": "CodeRoom",
-  "description": "",
-  "repoUrl": "https://github.com/Rohitt0/coderoom"
+  "liveUrl": "https://coderoom-m7fl.vercel.app",
+  "repoUrl": "https://github.com/Rohitt0/coderoom",
+  "order": 1
 }
