@@ -1,9 +1,16 @@
 {
   "status": "Live",
   "title": "DSA Arcade",
+<<<<<<< HEAD
   "cover": "/uploads/image_2026-10-15_210944551.png",
   "order": 1,
   "tagline": "Gamified dsa learning platform",
+=======
+  "cover": "/uploads/image_2026-10-15_214859271.png",
+  "order": 1,
+  "tagline": "Gamified dsa learning platform",
+  "tech": [],
+>>>>>>> bee23c0 (update)
   "liveUrl": "https://dsa-arcade-gilt.vercel.app",
   "repoUrl": "https://github.com/Rohitt0/dsa-arcade"
 }
