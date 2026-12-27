@@ -1,16 +1,34 @@
-# Portfolio (Next.js + Decap CMS + Motion)
-Content lives in `content/*.json` and is edited at `/admin`. Every save is a Git commit.
+# Rohit Singh — Portfolio
 
-## Edit locally (no login needed)
-1. `npm i`
-2. Terminal A: `npx decap-server`   Terminal B: `npm run dev`
-3. Open http://localhost:3000/admin, edit, and save. Files change in `content/` and `public/uploads/`.
-4. `git add -A && git commit && git push` to publish.
+My personal corner of the internet, showcasing my projects, writing, and journey as a software engineer.
 
-## Edit on the live site (GitHub login)
-1. [Register a GitHub OAuth app](https://github.com/settings/applications/new) for the production domain. Use the portfolio homepage as the homepage URL and append `/api/decap/auth` to its origin for the authorization callback URL.
-2. Generate a client secret. In Vercel project settings, add these environment variables for Production only.
-   - `CMS_ORIGIN` — the exact HTTPS origin used for admin, e.g. `https://example.com` without a trailing slash.
-   - `CMS_GITHUB_CLIENT_ID` — the OAuth app client ID.
-   - `CMS_GITHUB_CLIENT_SECRET` — the OAuth app secret. Mark it sensitive and keep it out of Git.
-3. Redeploy and sign in at `/admin` on that same domain. The Next.js route handles both the login and callback. It requests GitHub's `public_repo` scope, which covers public repositories your account can write to. Use an account with write access to this portfolio.
+<img width="1902" height="950" alt="image" src="https://github.com/user-attachments/assets/383950b7-e530-49cf-9f78-dee7e304a7ae" />
+
+🌐 [Live Website](https://www.rohitfs.me)
+
+## Tech Stack
+
+- **Framework** — Next.js 15, TypeScript
+- **Styling** — Tailwind CSS
+- **Animations** — Motion, Lenis
+- **CMS** — Decap CMS
+- **Deployment** — Vercel
+
+## Features
+
+- Minimal, responsive design
+- Dark and light themes
+- Smooth scrolling and animations
+- Git-powered content management
+- Projects and personal blog
+
+## Getting Started
+
+Clone the repository and run:
+
+    npm install
+    npm run dev
+
+---
+
+Designed and built by [Rohit Singh](https://github.com/Rohitt0).
