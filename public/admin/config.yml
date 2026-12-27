@@ -2,7 +2,7 @@ backend:
   name: github
   repo: Rohitt0/Portfolio
   branch: main
-  # base_url: https://YOUR-OAUTH-PROXY   # needed for login on the live site (see README)
+  auth_endpoint: api/decap/auth
 local_backend: true
 media_folder: public/uploads
 public_folder: /uploads

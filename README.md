@@ -8,6 +8,9 @@ Content lives in `content/*.json` and is edited at `/admin`. Every save is a Git
 4. `git add -A && git commit && git push` to publish.
 
 ## Edit on the live site (GitHub login)
-Decap's GitHub backend needs a small OAuth service. Use one of: Netlify (site as a Netlify site with GitHub OAuth),
-or a free Cloudflare Worker such as `sveltia/sveltia-cms-auth`. Create a GitHub OAuth App, deploy the proxy,
-then uncomment `base_url` in `public/admin/config.yml` with the proxy URL. Vercel redeploys on each commit.
+1. [Register a GitHub OAuth app](https://github.com/settings/applications/new) for the production domain. Use the portfolio homepage as the homepage URL and append `/api/decap/auth` to its origin for the authorization callback URL.
+2. Generate a client secret. In Vercel project settings, add these environment variables for Production only.
+   - `CMS_ORIGIN` — the exact HTTPS origin used for admin, e.g. `https://example.com` without a trailing slash.
+   - `CMS_GITHUB_CLIENT_ID` — the OAuth app client ID.
+   - `CMS_GITHUB_CLIENT_SECRET` — the OAuth app secret. Mark it sensitive and keep it out of Git.
+3. Redeploy and sign in at `/admin` on that same domain. The Next.js route handles both the login and callback. It requests GitHub's `public_repo` scope, which covers public repositories your account can write to. Use an account with write access to this portfolio.
